@@ -1,0 +1,8 @@
+# Dependencies (installed during build)
+node_modules/
+
+# Build output (generated during build)
+build/
+
+# Lock file (generated during npm install)
+package-lock.json
